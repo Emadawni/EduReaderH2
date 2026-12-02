@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">EduReader</string>
-    <string name="settings_title">Display &amp; Learning Preferences</string>
-    <string name="select_language">Select Language:</string>
+    <string name="app_name">القارئ التعليمي</string>
+    <string name="settings_title">تفضيلات العرض والتعلم</string>
+    <string name="select_language">اختر اللغة:</string>
     <string name="lang_en">English</string>
-    <string name="lang_ar">Arabic</string>
-    <string name="select_size">Text Size:</string>
-    <string name="size_small">Small</string>
-    <string name="size_medium">Medium</string>
-    <string name="size_large">Large</string>
-    <string name="btn_save">Save Settings</string>
-    <string name="msg_saved">Preferences saved successfully!</string>
+    <string name="lang_ar">العربية</string>
+    <string name="select_size">حجم الخط:</string>
+    <string name="size_small">صغير</string>
+    <string name="size_medium">متوسط</string>
+    <string name="size_large">كبير</string>
+    <string name="btn_save">حفظ الإعدادات</string>
+    <string name="msg_saved">تم حفظ تفضيلاتك بنجاح!</string>
 
-    <string name="lesson_tag">LESSON 01 • OPERATING SYSTEMS</string>
-    <string name="lesson_title">Computer Memory Management Basics</string>
-    <string name="lesson_body">Memory management is one of the most important tasks of an operating system, organizing the allocation of Random Access Memory (RAM) across running programs.\n\n1. Virtual Memory: Maps program addresses to physical memory to run applications efficiently.\n\n2. Paging: Divides memory into equal blocks to prevent fragmentation and isolate each program from others.\n\n3. Cache Memory: Keeps the most frequently used data close to the processor to speed up performance.</string>
+    <string name="lesson_tag">الدرس الأول • أنظمة التشغيل</string>
+    <string name="lesson_title">أساسيات إدارة الذاكرة في الحاسوب</string>
+    <string name="lesson_body">تُعد إدارة الذاكرة من أهم مهام نظام التشغيل، حيث تنظم توزيع ذاكرة الوصول العشوائي (RAM) على البرامج قيد التشغيل.\n\n١. الذاكرة الافتراضية: تربط عناوين البرامج بالذاكرة الفيزيائية لتشغيل التطبيقات بكفاءة عالية.\n\n٢. تقسيم الصفحات (Paging): تقسّم الذاكرة إلى كتل متساوية لمنع التشتت وعزل كل برنامج عن الآخر.\n\n٣. الذاكرة المخبئية (Cache): تحتفظ بالبيانات الأكثر استخداماً قرب المعالج لتسريع الأداء.</string>
 </resources>

@@ -1,6 +1,5 @@
 package com.example.edureaderh2;
 
-import android.content.Context;
 import android.os.Bundle;
 import android.util.TypedValue;
 import android.widget.Button;
@@ -8,6 +7,8 @@ import android.widget.RadioButton;
 import android.widget.TextView;
 import android.widget.Toast;
 import androidx.appcompat.app.AppCompatActivity;
+import androidx.appcompat.app.AppCompatDelegate;
+import androidx.core.os.LocaleListCompat;
 
 public class MainActivity extends AppCompatActivity
 {
@@ -16,14 +17,15 @@ public class MainActivity extends AppCompatActivity
     private TextView tvTitle, tvContent;
 
     @Override
-    protected void attachBaseContext(Context newBase)
-    {
-        super.attachBaseContext(PrefsHelper.applySavedLocale(newBase));
-    }
-
-    @Override
     protected void onCreate(Bundle savedInstanceState)
     {
+        String savedLang = PrefsHelper.getLanguage(this);
+        String currentTags = AppCompatDelegate.getApplicationLocales().toLanguageTags();
+        if (!savedLang.equals(currentTags))
+        {
+            AppCompatDelegate.setApplicationLocales(LocaleListCompat.forLanguageTags(savedLang));
+        }
+
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
 
@@ -48,7 +50,9 @@ public class MainActivity extends AppCompatActivity
 
             PrefsHelper.saveSettings(this, lang, size);
             Toast.makeText(this, getString(R.string.msg_saved), Toast.LENGTH_SHORT).show();
-            recreate();
+
+            loadAndApplyPreferences();
+            AppCompatDelegate.setApplicationLocales(LocaleListCompat.forLanguageTags(lang));
         });
     }
 
